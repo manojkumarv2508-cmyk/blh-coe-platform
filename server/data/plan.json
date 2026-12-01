@@ -1,0 +1,5471 @@
+{
+ "days": [
+  {
+   "day": 1,
+   "week": 1,
+   "build": "Set up Python, VS Code, Git and Claude Code. Create your GitHub repo \"intern-45-days\" and push Day 1 notes.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Stanford CS229: Machine Learning Lecture 1 - Andrew Ng (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 75,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=jGwO_UgTS7I"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Stanford CS229: Machine Learning - Linear Regression and Gradient Descent | Lecture 2 (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 78,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=4b4MUYve_U8"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 1: Course Overview + Introduction to the Shell [Part 1 of 2, from the start]",
+     "channel": "Missing Semester",
+     "min": 37,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=MSgoeuMqUmU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Vectors | Chapter 1, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=k7RM-ot2NWY"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "How the internet works",
+     "title": "How the Internet Works in 9 Minutes",
+     "channel": "ByteByteGo",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=sMHzfigUxz4"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 2,
+   "week": 1,
+   "build": "Implement linear regression with gradient descent in NumPy (no scikit-learn). Plot the cost going down.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Locally Weighted & Logistic Regression | Stanford CS229: Machine Learning - Lecture 3 (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 80,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=het9HFqo1TQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Lecture 4 - Perceptron & Generalized Linear Model | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 82,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=iZTeva0WSTQ"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 1: Course Overview + Introduction to the Shell [Part 2 of 2, start at 0:37:00]",
+     "channel": "Missing Semester",
+     "min": 37,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=MSgoeuMqUmU&t=2220s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=XkY2DOUCWMU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Three-dimensional linear transformations | Chapter 5, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=rHLEWRxRGiM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "The determinant | Chapter 6, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 12,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=uQhTuRlWMxw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "DNS",
+     "title": "Everything You Need to Know About DNS: Crash Course System Design #4",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=27r4Bzuj5NQ"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 3,
+   "week": 1,
+   "build": "Logistic regression from scratch on a small dataset; plot the decision boundary.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Lecture 5 - GDA & Naive Bayes | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=nt63k3bfXS0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Lecture 8 - Data Splits, Models & Cross-Validation | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 83,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=rjbkWSTjHzM"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 2: Command-line Environment [Part 1 of 2, from the start]",
+     "channel": "Missing Semester",
+     "min": 33,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ccBGsPedE9Q"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Nonsquare matrices as transformations between dimensions | Chapter 8, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=v8VSDg_WQlA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Dot products and duality | Chapter 9, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=LyGKycYT2v0"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Cross products | Chapter 10, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=eu6i7WJeinw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "HTTP & HTTPS",
+     "title": "HTTP vs HTTPS Explained",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=WvSVSbGo0wI"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 4,
+   "week": 1,
+   "build": "Train/validation/test split and cross-validation. Compare a decision tree and a random forest in scikit-learn.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Lecture 9 - Decision Trees and Ensemble Methods | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 81,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=wr9gUr-eWdA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Machine Learning",
+     "title": "Lecture 11 - Backprop & Improving Neural Networks | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 77,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=zUazLXZZA2U"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 2: Command-line Environment [Part 2 of 2, start at 0:33:00]",
+     "channel": "Missing Semester",
+     "min": 33,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ccBGsPedE9Q&t=1980s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Cross products in the light of linear transformations | Chapter 11, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=BaM7OCEm3G0"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Cramer's rule, explained geometrically | Chapter 12, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 12,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=jBsC34PxzoM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Change of basis | Chapter 13, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=P2LTAUO1TdA"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "HTTP status codes & versions",
+     "title": "HTTP Status Codes Explained In 5 Minutes",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=qmpUfWN7hh4"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "HTTP status codes & versions",
+     "title": "HTTP 1 Vs HTTP 2 Vs HTTP 3!",
+     "channel": "ByteByteGo",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=UMwQjFzTQXw"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 5,
+   "week": 1,
+   "build": "SVM with linear, polynomial and RBF kernels on a toy dataset. Write when you would use each.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 6 - Support Vector Machines | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 81,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=lDwow4aOrtg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 7 - Kernels | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 80,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=8NYoQiRANpg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 5: Version Control and Git [Part 1 of 2, from the start]",
+     "channel": "Missing Semester",
+     "min": 34,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=9K8lB61dl3Y"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 17,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=PFDu9oVAE-g"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "A quick trick for computing eigenvalues | Chapter 15, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=e50Bj7jn9IQ"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "APIs & REST",
+     "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=-mN3VyJuCjM"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 6,
+   "week": 1,
+   "build": "Error-analysis notebook: diagnose bias vs variance on your Day 4 model and fix one problem.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Discussion Section: Learning Theory | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 86,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=iVOxMcumR4A"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 12 - Debugging ML Models and Error Analysis | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=ORrStCArmP4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Lecture 5: Version Control and Git [Part 2 of 2, start at 0:34:00]",
+     "channel": "Missing Semester",
+     "min": 34,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=2070s"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "A brief introduction to Git for beginners | GitHub",
+     "channel": "GitHub",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=r8jQ9hVA2qs"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "Beginner Git commands you need to know (WITH EXAMPLES)",
+     "channel": "GitHub",
+     "min": 14,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=rE2zRhZdjFU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Linear Algebra",
+     "title": "Abstract vector spaces | Chapter 16, Essence of linear algebra",
+     "channel": "3Blue1Brown",
+     "min": 17,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=TgKwz5Ikpc8"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "The essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 17,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=WUvTyaaNkzM"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "GraphQL & gRPC",
+     "title": "What Is GraphQL? REST vs. GraphQL",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=yWzKJPw_VzM"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "GraphQL & gRPC",
+     "title": "What is RPC? gRPC Introduction.",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=gnchfOojMk4"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 7,
+   "week": 1,
+   "build": "WEEK 1 TEST (ML quiz). K-means and PCA on a real dataset. 5-minute demo to your mentor. Weekly demo: A working ML predictor (regression + classifier) with a README.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 13 - Expectation-Maximization Algorithms | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 81,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=rVfZHWTwXSA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 15 - PCA and ICA | Stanford CS229: Machine Learning Andrew Ng - Autumn 2018",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=dyb_cFywuik"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to create your first GitHub repository: A beginner's guide | Tutorial",
+     "channel": "GitHub",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-RZ03WHqkaY"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to create a pull request in 4 min | GitHub for Beginners",
+     "channel": "GitHub",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=nCKdihvneS0"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to merge a pull request | Introduction to GitHub",
+     "channel": "GitHub",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=FDXSgyDGmho"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to use GitHub issues and projects | GitHub for Beginners",
+     "channel": "GitHub",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=c67GaAkf1BE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to use GitHub Actions | GitHub for Beginners",
+     "channel": "GitHub",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BQrohJ3PT7I"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Developer basics: shell, tools, Git",
+     "title": "How to use Git and GitHub in VS Code | Tutorial for beginners",
+     "channel": "GitHub",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=NFjz1AGKA4c"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 17,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=9vKqVkMQHKk"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Derivative formulas through geometry | Chapter 3, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 18,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=S0_qX4VJhMQ"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Latency & throughput",
+     "title": "Latency Numbers Programmer Should Know: Crash Course System Design #1",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=FqR5vESuKe0"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 8,
+   "week": 2,
+   "build": "Value iteration on a small grid world (MDP); explain states, rewards and policy.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 16 - Independent Component Analysis & RL | Stanford CS229: Machine Learning (Autumn 2018)",
+     "channel": "Stanford Online",
+     "min": 78,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=YQA9lLdLig8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Machine Learning",
+     "title": "Lecture 17 - MDPs & Value/Policy Iteration | Stanford CS229: Machine Learning Andrew Ng (Autumn2018)",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=d5gaWTo6kDM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Welcome (Deep Learning Specialization C1W1L01)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CS4cs9xVecg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "What is a Neural Network? (C1W1L02)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=n1l-9lIMW7E"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Supervised Learning with a Neural Network (C1W1L03)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BYGpKPY9pO0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Why is deep learning taking off? (C1W1L04)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=xflCLdJh0n0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "About This Course (C1W1L05)",
+     "channel": "DeepLearningAI",
+     "min": 2,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ysnIDax71yY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Course Resources (C1W1L06)",
+     "channel": "DeepLearningAI",
+     "min": 2,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=7AZjh2VXD6E"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Using LLMs well",
+     "title": "How I use LLMs [Part 1 of 3, from the start]",
+     "channel": "Andrej Karpathy",
+     "min": 44,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 16,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=YG15m2VwSjA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=m2MIpDrF7Es"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Scaling up vs out",
+     "title": "System Design BASICS: Horizontal vs. Vertical Scaling",
+     "channel": "Gaurav Sen",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=xpDnVSmNFX0"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 9,
+   "week": 2,
+   "build": "Build a 2-layer neural network from scratch in NumPy (forward pass + backprop).",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Binary Classification (C1W2L01)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=eqEc66RFY0I"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Logistic Regression (C1W2L02)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=hjrYrynGWGA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Logistic Regression Cost Function (C1W2L03)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=SHEPb1JHw5o"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Descent (C1W2L04)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=uJryes5Vk1o"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Derivatives (C1W2L05)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=GzphoJOVEcE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "More Derivative Examples (C1W2L06)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=5H7M5Vd3-pk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Computation Graph (C1W2L07)",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=hCP1vGoCdYU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Derivatives With Computation Graphs (C1W2L08)",
+     "channel": "DeepLearningAI",
+     "min": 15,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=nJyUyKN-XBQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Logistic Regression Gradient Descent (C1W2L09)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=z_xiwjEdAC4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Descent on m Examples (C1W2L10)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KKfZLXcF-aE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Vectorization (C1W2L11)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=qsIrQi0fzbY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "More Vectorization Examples (C1W2L12)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=pYWASRauTzs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Vectorizing Logistic Regression (C1W2L13)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=okpqeEUdEkY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Vectorizing Logistic Regression's Gradient Computation (C1W2L14)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2BkqApHKwn0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Broadcasting in Python (C1W2L15)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=tKcLaGdvabM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "A Note on Python/Numpy Vectors (C1W2L16)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=V2QlTmh6P2Y"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Quick Tour of Jupyter/iPython Notebooks (C1W2L17)",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=0S9c7nHoDws"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Explanation of Logistic Regression's Cost Function (C1W2L18)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=k_S5fnKjO-4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Neural Network Overview (C1W3L01)",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=fXOsFF95ifk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Neural Network Representations (C1W3L02)",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CcRkHl75Z-Y"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Computing Neural Network Output (C1W3L03)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=rMOdrD61IoU"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Using LLMs well",
+     "title": "How I use LLMs [Part 2 of 3, start at 0:43:00]",
+     "channel": "Andrej Karpathy",
+     "min": 44,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw&t=2620s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 16,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=qb40J4N1fa4"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 18,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=kfF40MiS7zA"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Load balancing",
+     "title": "What is LOAD BALANCING? ⚖️",
+     "channel": "Gaurav Sen",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=K0Ta65OqQkY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Load balancing",
+     "title": "Top 6 Load Balancing Algorithms Every Developer Should Know",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=dBmxNsS3BGE"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 10,
+   "week": 2,
+   "build": "Vectorise your network, add ReLU, train it on part of MNIST.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Vectorizing Across Multiple Examples (C1W3L04)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=xy5MOQpx3aQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Explanation For Vectorized Implementation (C1W3L05)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=kkWRbIb42Ms"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Activation Functions (C1W3L06)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Xvg00QnyaIY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Why Non-linear Activation Functions (C1W3L07)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=NkOv_k7r6no"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Derivatives Of Activation Functions (C1W3L08)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=P7_jFxTtJEo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Descent For Neural Networks (C1W3L09)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=7bLEWDZng_M"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Backpropagation Intuition (C1W3L10)",
+     "channel": "DeepLearningAI",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=yXcQ4B-YSjQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Random Initialization (C1W3L11)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=6by6Xas_Kho"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Deep L-Layer Neural Network (C1W4L01)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2gw5tE2ziqA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Forward Propagation in a Deep Network (C1W4L02)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=a8i2eJin0lY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Getting Matrix Dimensions Right (C1W4L03)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=yslMo3hSbqE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Why Deep Representations? (C1W4L04)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=5dWp1mw_XNk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Building Blocks of a Deep Neural Network (C1W4L05)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=B7-iPbddhsw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Forward and Backward Propagation (C1W4L06)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=qzPQ8cEsVK8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Parameters vs Hyperparameters (C1W4L07)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=VTE2KlfoO3Q"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "What does this have to do with the brain? (C1W4L08)",
+     "channel": "DeepLearningAI",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2zgon7XfN4I"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Train/Dev/Test Sets (C2W1L01)",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=1waHlpKiNyY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Bias/Variance (C2W1L02)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=SjQyLhQIXSM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Basic Recipe for Machine Learning (C2W1L03)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=C1N_PDHuJ6Q"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Using LLMs well",
+     "title": "How I use LLMs [Part 3 of 3, start at 1:27:00]",
+     "channel": "Andrej Karpathy",
+     "min": 44,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw&t=5240s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 21,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=rfG8ce4nNh0"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "What does area have to do with slope? | Chapter 9, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=FnJqaIESC2s"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Proxy, reverse proxy, API gateway",
+     "title": "Reverse Proxy vs API Gateway vs Load Balancer",
+     "channel": "ByteByteGo",
+     "min": 3,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=RqfaTIWc3LQ"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 11,
+   "week": 2,
+   "build": "Add L2 regularisation and dropout; compare learning curves.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Regularization (C2W1L04)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=6g0t3Phly2M"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Why Regularization Reduces Overfitting (C2W1L05)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=NyG-7nRpsW8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Dropout Regularization (C2W1L06)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=D8PJAL-MZv8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Understanding Dropout (C2W1L07)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ARq74QuavAo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Other Regularization Methods (C2W1L08)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BOCLq2gpcGU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Normalizing Inputs (C2W1L09)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=FDCfw-YqWTE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Vanishing/Exploding Gradients (C2W1L10)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=qhXZsFVxGKo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Weight Initialization in a Deep Network (C2W1L11)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=s2coXdufOzE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Numerical Approximations of Gradients (C2W1L12)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=y1xoI7mBtOc"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Checking (C2W1L13)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=QrzApibhohY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Checking Implementation Notes (C2W1L14)",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=4Ct3Yujl1dk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Mini Batch Gradient Descent (C2W2L01)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=4qJaSmvhxi8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Understanding Mini-Batch Gradient Dexcent (C2W2L02)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-_4Zi8fCZO4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Exponentially Weighted Averages (C2W2L03)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=lAq96T8FkTw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Understanding Exponentially Weighted Averages (C2W2L04)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=NxTFlzBjS-4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Bias Correction of Exponentially Weighted Averages (C2W2L05)",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=lWzo8CajF5s"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Gradient Descent With Momentum (C2W2L06)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=k8fTYJPd3_I"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "RMSProp (C2W2L07)",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_e-LFe_igno"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Adam Optimization Algorithm (C2W2L08)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JXQT_vxqwIs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Learning Rate Decay (C2W2L09)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=QzulmoOg2JE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Tuning Process (C2W3L01)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=AXDByU3D1hA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Using an Appropriate Scale (C2W3L02)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=cSoK_6Rkbfg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Mastering Claude Code in 30 minutes",
+     "channel": "Anthropic",
+     "min": 28,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=6eBSHbLKuN0"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude Code best practices | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 26,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=gv0WHhKelSE"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Higher order derivatives | Chapter 10, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=BLkz5LGWihw"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "Taylor series | Chapter 11, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 22,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Caching",
+     "title": "Caching in distributed systems: A friendly introduction",
+     "channel": "Gaurav Sen",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=zw7VwIlkPPc"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Caching",
+     "title": "Cache Systems Every Developer Should Know",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=dGAgxozNWFE"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 12,
+   "week": 2,
+   "build": "Implement mini-batch SGD, momentum and Adam; plot loss for each.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Hyperparameter Tuning in Practice (C2W3L03)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=wKkcBPp3F1Y"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Normalizing Activations in a Network (C2W3L04)",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=tNIpEZLv_eg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Fitting Batch Norm Into Neural Networks (C2W3L05)",
+     "channel": "DeepLearningAI",
+     "min": 13,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=em6dfRxYkYU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Why Does Batch Norm Work? (C2W3L06)",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=nUUqwaxLnWs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Batch Norm At Test Time (C2W3L07)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=5qefnAek8OA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Softmax Regression (C2W3L08)",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LLux1SW--oM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "Training Softmax Classifier (C2W3L09)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ueO_Ph0Pyqk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "The Problem of Local Optima (C2W3L10)",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=fODpu1-lNTw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Deep Learning",
+     "title": "TensorFlow (C2W3L11)",
+     "channel": "DeepLearningAI",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=S9ElPZupUsE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Improving Model Performance (C3W1L01)",
+     "channel": "DeepLearningAI",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=dFX8k1kXhOw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Orthogonalization (C3W1L02 )",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=UEtvV1D6B3s"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Single Number Evaluation Metric (C3W1L03)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=sofffBNhVSo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Satisficing and Optimizing Metrics (C3W1L04)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BH9mlmdXzzI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Train/Dev/Test Set Distributions (C3W1L05)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=M3qpIzy4MQk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Sizeof Dev and Test Sets (C3W1L06)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_Fe5kKmFieg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "When to Change Dev/Test Sets (C3W1L07)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DFUqMbWs5d8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "C3W1L08 WhyHumanLevelPerformance",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=J3HHOwcrkK8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Avoidable Bias (C3W1L09)",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CZf3oo0fuh0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Understanding Human-Level Performance? (C3W1L10)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=NUmbgp1h64E"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Learn AI Coding the Right Way (No Vibe Coding) | New Playlist | CampusX",
+     "channel": "CampusX",
+     "min": 17,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=K_KIQA849cs"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "How to Setup Claude Code on your System | Run Claude for Free | CampusX",
+     "channel": "CampusX",
+     "min": 27,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=YjLF6jTyAVk"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Calculus",
+     "title": "The other way to visualize derivatives | Chapter 12, Essence of calculus",
+     "channel": "3Blue1Brown",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=CfW845LNObM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Neural-network maths",
+     "title": "But what is a neural network? | Deep learning chapter 1",
+     "channel": "3Blue1Brown",
+     "min": 19,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=aircAruvnKk"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Cache strategies & pitfalls",
+     "title": "Caching Pitfalls Every Developer Should Know",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=wh98s0XhMmQ"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 13,
+   "week": 2,
+   "build": "Rebuild your network in PyTorch. Write a one-page \"ML project strategy\" for a project idea.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Surpassing Human-Level Performance (C3W1L11)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=dM0exrbVZ08"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Improving Model Performance (C3W1L12)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=zg26t-BH7ao"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Carrying Out Error Analysis (C3W2L01)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JoAxZsdw_3w"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Cleaning Up Incorrectly Labelled Data (C3W2L02)",
+     "channel": "DeepLearningAI",
+     "min": 13,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=jyjJ-RpQ5zQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Build First System Quickly, Then Iterate (C3W2L03)",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=HfM8UIohGE0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Training and Testing on Different Distributions (C3W2L04)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=sfk5h0yC67o"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Bias and Variance With Mismatched Data (C3W2L05)",
+     "channel": "DeepLearningAI",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2BH49JG_sTs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Addressing Data Mismatch (C3W2L06)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=sn_QSB7T1xo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Transfer Learning (C3W2L07)",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=yofjFQddwHE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Multitask Learning (C3W2L08)",
+     "channel": "DeepLearningAI",
+     "min": 13,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=UdXfsAr4Gjw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "What is end-to-end deep learning? (C3W2L09)",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ImUoubi_t7s"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Whether to Use End-To-End Deep Learning (C3W2L10)",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=l_-CUyEx_x4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Slash Commands in Claude Code | CampusX",
+     "channel": "CampusX",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=eW9FADWxS1k"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Making Code Changes using Claude Code | How to Add Image as Context | CampusX",
+     "channel": "CampusX",
+     "min": 22,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-Lt-ntUDj-g"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Neural-network maths",
+     "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+     "channel": "3Blue1Brown",
+     "min": 21,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=IHZwWFHWa-w"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Neural-network maths",
+     "title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+     "channel": "3Blue1Brown",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Ilg3gGewQ5U"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "CDN",
+     "title": "What Is A CDN? How Does It Work?",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=RI9np1LWzqw"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 14,
+   "week": 2,
+   "build": "WEEK 2 TEST. Demo: PyTorch classifier with a clean experiment log. Weekly demo: Your own neural network, first in NumPy, then in PyTorch.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Stanford CS230 | Autumn 2025 | Lecture 2: Supervised, Self-Supervised, & Weakly Supervised Learning",
+     "channel": "Stanford Online",
+     "min": 100,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DNCn1BpCAUY"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Context Window Management in Claude Code | CampusX",
+     "channel": "CampusX",
+     "min": 35,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=lN5tLx2_7HQ"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Neural-network maths",
+     "title": "Backpropagation calculus | Deep Learning Chapter 4",
+     "channel": "3Blue1Brown",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=tIeHLnjs5U8"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "SQL vs NoSQL",
+     "title": "Introduction to NoSQL databases",
+     "channel": "Gaurav Sen",
+     "min": 26,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=xQnIN9bW0og"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 15,
+   "week": 3,
+   "build": "Generate an adversarial example (FGSM) against your model; explain why it works.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Stanford CS230 | Autumn 2025 | Lecture 4: Adversarial Robustness and Generative Models",
+     "channel": "Stanford Online",
+     "min": 107,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=aWlRtOlacYM"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude.md | Claude Code — The Most Important File | CampusX",
+     "channel": "CampusX",
+     "min": 46,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=QzA12C5NsjU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 1: Probability and Counting | Statistics 110",
+     "channel": "Harvard University",
+     "min": 46,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KbB0FjPg0mw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "ACID transactions",
+     "title": "ACID Properties in Databases With Examples",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=GAe5oB742dw"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 16,
+   "week": 3,
+   "build": "Train an agent on CartPole with a deep RL library; explain reward and policy.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Stanford CS230 | Autumn 2025 | Lecture 5: Deep Reinforcement Learning",
+     "channel": "Stanford Online",
+     "min": 105,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=4E27qlfYw0A"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Spec-Driven Development in Claude Code | CampusX",
+     "channel": "CampusX",
+     "min": 28,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=AjKFApDdffA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 2: Story Proofs, Axioms of Probability | Statistics 110",
+     "channel": "Harvard University",
+     "min": 46,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=FJd_1H3rZGg"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Indexes & query speed",
+     "title": "Secret To Optimizing SQL Queries - Understand The SQL Execution Order",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=BHwzDmr6d7s"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 17,
+   "week": 3,
+   "build": "Interpretability: saliency maps / Grad-CAM on your image model; write what the model looks at.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Deep Learning",
+     "title": "Stanford CS230 | Autumn 2025 | Lecture 10: What’s Going On Inside My Model?",
+     "channel": "Stanford Online",
+     "min": 107,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Ozb1AR_F5MU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L01 Computer Vision",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ArPaAX_PhIs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L02 Edge Detection Examples",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XuD4C8vJzEQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L03 More Edge Detection",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=am36dePheDc"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L04 Padding",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=smHa2442Ah4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L05 Strided Convolutions",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=tQYZaDn_kSg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L06 Convolutions Over Volumes",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KTB_OFoAQcc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Plan Mode in Claude Code | Ultraplan Mode in Claude Code | CampusX",
+     "channel": "CampusX",
+     "min": 38,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=yz-7Oczvg34"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 3: Birthday Problem, Properties of Probability | Statistics 110",
+     "channel": "Harvard University",
+     "min": 49,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LZ5Wergp_PA"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Replication",
+     "title": "Distributed Consensus and Data Replication strategies on the server",
+     "channel": "Gaurav Sen",
+     "min": 16,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=GeGxgmPTe4c"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 18,
+   "week": 3,
+   "build": "Write a convolution by hand in NumPy, then a small CNN in PyTorch on CIFAR-10.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L07 One Layer of a Convolutional Net",
+     "channel": "DeepLearningAI",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=jPOAS7uCODQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L08 Simple Convolutional Network Example",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=3PyJA9AfwSk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L09 Pooling Layers",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=8oOgPUO-TBY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L10 CNN Example",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=bXJx7y51cl0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W1L11 Why Convolutions",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ay3zYUeuyhU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L01 Why look at case studies?",
+     "channel": "DeepLearningAI",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-bvTzZCEOdM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L02 Classic Network",
+     "channel": "DeepLearningAI",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=dZVkygnKh1M"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L03 Resnets",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ZILIbUvp5lk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L04 Why ResNets Work",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=RYth6EbBUqM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L05 Network In Network",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=c1RBQzKsDCk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L06 Inception Network Motivation",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=C86ZXvgpejM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L07 Inception Network",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KfV8CJh7hE0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L08 Using Open Source Implementation",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=cFFu__mcoIw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L09 Transfer Learning",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=FQM13HkEfBk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L10 Data Augmentation",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JI8saFjK84o"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W2L11 State of Computer Vision",
+     "channel": "DeepLearningAI",
+     "min": 13,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=c3zw6KI6dLc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude Code Custom Slash Commands | Stop Repeating Prompts | CampusX",
+     "channel": "CampusX",
+     "min": 46,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ep2P9hvmvzY"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 4: Conditional Probability | Statistics 110 [Part 1 of 2, from the start]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=P7NE4WF8j-Q"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Sharding / partitioning",
+     "title": "What is DATABASE SHARDING?",
+     "channel": "Gaurav Sen",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=5faMjKuB9bc"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 19,
+   "week": 3,
+   "build": "Transfer learning: fine-tune a ResNet on your own 2-3 class image dataset.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L01 Object Localization",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=GSwYGkTfOKk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L02 Landmark Detection",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=rRB9iymNy1w"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L03 Object Detection",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=5e5pjeojznk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L04 Convolutional Implementation Sliding Windows",
+     "channel": "DeepLearningAI",
+     "min": 11,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XdsmlBGOK-k"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L06 Intersection Over Union",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ANIzQ5G-XPE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L07 Nonmax Suppression",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=VAo84c1hQX8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L08 Anchor Boxes",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=RTlwl2bv0Tg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L09 YOLO Algorithm",
+     "channel": "DeepLearningAI",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=9s_FpMpdYW8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W3L10 Region Proposals",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=6ykvU9WuIws"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L01 What is face recognition",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-FfMVnwXrZ0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L02 One Shot Learning",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=96b_weTZb2w"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L03 Siamese Network",
+     "channel": "DeepLearningAI",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=6jfw8MuKwpI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L04 Triplet loss",
+     "channel": "DeepLearningAI",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=d2XB5-tuCWU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L05 Face Verification",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=0NSLgoEtdnw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L06 What is neural style transfer?",
+     "channel": "DeepLearningAI",
+     "min": 2,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=R39tWYYKNcI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L07 What are deep CNs learning?",
+     "channel": "DeepLearningAI",
+     "min": 8,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ChoV5h7tw5A"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L08 Cost Function",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=xY-DMAJpIP4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L09 Content Cost Function",
+     "channel": "DeepLearningAI",
+     "min": 4,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=b1I5X3UfEYI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L10 Style Cost Function",
+     "channel": "DeepLearningAI",
+     "min": 17,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=QgkLfjfGul8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Computer Vision",
+     "title": "C4W4L11 1D and 3D Generalizations",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Cn8AtS-9Nwc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude Code Skills: Full Guide | CampusX",
+     "channel": "CampusX",
+     "min": 50,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JN7QCdvJwwM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 4: Conditional Probability | Statistics 110 [Part 2 of 2, start at 0:25:00]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=P7NE4WF8j-Q&t=1500s"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Consistent hashing",
+     "title": "Consistent Hashing | Algorithms You Should Know #1",
+     "channel": "ByteByteGo",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=UF9Iqmg94tk"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 20,
+   "week": 3,
+   "build": "Run YOLO object detection on your own photos; explain IoU and non-max suppression.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N | Spring 2025 | Lecture 8: Attention and Transformers",
+     "channel": "Stanford Online",
+     "min": 67,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=RQowiOF_FvQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N | Spring 2025 | Lecture 9: Object Detection, Image Segmentation, Visualizing",
+     "channel": "Stanford Online",
+     "min": 74,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=PTypu6GqEd4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude SubAgents: Solve Context & Token Cost Problems | CampusX",
+     "channel": "CampusX",
+     "min": 48,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=aZCU_wTXwfo"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 5: Conditioning Continued, Law of Total Probability | Statistics 110 [Part 1 of 2, from the start]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JzDvVgNDxo8"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "CAP theorem",
+     "title": "CAP Theorem Simplified",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=BHqjEjzAicA"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 21,
+   "week": 3,
+   "build": "WEEK 3 TEST. Demo: image app (upload photo -> prediction) with Gradio or Streamlit. Weekly demo: An image app: upload a photo, get a prediction (Gradio/Streamlit).",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N | Spring 2025 | Lecture 12: Self-Supervised Learning",
+     "channel": "Stanford Online",
+     "min": 75,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=4howBU7THbM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N Deep Learning for Computer Vision | Spring 2025 | Lecture 13: Generative Models 1",
+     "channel": "Stanford Online",
+     "min": 73,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=zbHXQRUNlH0"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude Custom Subagents (Build Your Own AI Workers) | CampusX",
+     "channel": "CampusX",
+     "min": 47,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CBdixlYmtaw"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 5: Conditioning Continued, Law of Total Probability | Statistics 110 [Part 2 of 2, start at 0:25:00]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JzDvVgNDxo8&t=1500s"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Consistency models",
+     "title": "Data Consistency and Tradeoffs in Distributed Systems",
+     "channel": "Gaurav Sen",
+     "min": 26,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=m4q7VkgDWrM"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Consistency models",
+     "title": "KISS, SOLID, CAP, BASE: Important Terms You Might Not Know!",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=cTyZ_hbmbDw"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 22,
+   "week": 4,
+   "build": "Zero-shot classification with CLIP and fine-tune a small Vision Transformer; compare.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N Deep Learning for Computer Vision | Spring 2025 | Lecture 14: Generative Models 2",
+     "channel": "Stanford Online",
+     "min": 72,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=Edr4uZFh4EE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Advanced Computer Vision",
+     "title": "Stanford CS231N Deep Learning for Computer Vision | Spring 2025 | Lecture 16: Vision and Language",
+     "channel": "Stanford Online",
+     "min": 70,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=mQOK0Mfyrkk"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Claude + MCP Explained | CampusX",
+     "channel": "CampusX",
+     "min": 55,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Q38npqiDxMI"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 8: Random Variables and Their Distributions | Statistics 110 [Part 1 of 2, from the start]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=k2BB0p8byGA"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Scaling databases",
+     "title": "7 Must-know Strategies to Scale Your Database",
+     "channel": "ByteByteGo",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=_1IKwnbscQU"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 23,
+   "week": 4,
+   "build": "Character-level RNN text generator in PyTorch.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N: NLP with Deep Learning | Winter 2021 | Lecture 1 - Intro & Word Vectors",
+     "channel": "Stanford Online",
+     "min": 84,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=rmVRLeJRkl4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N - NLP w/ DL | Winter 2021 | Lecture 5 - Recurrent Neural networks (RNNs)",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=PLryWeHPcBs"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Hooks in Claude Code — Full Theory + Practical Use | CampusX [Part 1 of 2, from the start]",
+     "channel": "CampusX",
+     "min": 32,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=oo1oADOiVmM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 8: Random Variables and Their Distributions | Statistics 110 [Part 2 of 2, start at 0:25:00]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=k2BB0p8byGA&t=1500s"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Key-value stores & Redis",
+     "title": "What Is Redis Really About? Why Is It So Popular?",
+     "channel": "ByteByteGo",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=z_NbVtbgBJw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Key-value stores & Redis",
+     "title": "How Key value Stores Work (Redis, DynamoDB, Memcached)?",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Dwt8R0KPu7k"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 24,
+   "week": 4,
+   "build": "Word embeddings: explore word2vec/GloVe analogies and visualise them.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N NLP with Deep Learning | Winter 2021 | Lecture 6 - Simple and LSTM RNNs",
+     "channel": "Stanford Online",
+     "min": 82,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=0LixFSa7yts"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N NLP with Deep Learning | Winter 2021 | Lecture 7 - Translation, Seq2Seq, Attention",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=wzfWHP6SXxY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L01 Basic Models",
+     "channel": "DeepLearningAI",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_i3aqgKVNQI"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Hooks in Claude Code — Full Theory + Practical Use | CampusX [Part 2 of 2, start at 0:32:00]",
+     "channel": "CampusX",
+     "min": 32,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=oo1oADOiVmM&t=1950s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 9: Expectation, Indicator Random Variables, Linearity | Statistics 110 [Part 1 of 2, from the start]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LX2q356N2rU"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Message queues",
+     "title": "What is a MESSAGE QUEUE and Where is it used?",
+     "channel": "Gaurav Sen",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=oUJbuFMyBDk"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 25,
+   "week": 4,
+   "build": "Sentiment classifier with an LSTM, then with a pretrained BERT; compare.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L02 Picking the most likely sentence",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Er2ucMxjdHE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L06 Bleu Score (Optional)",
+     "channel": "DeepLearningAI",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DejHQYAGb7Q"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L07 Attention Model Intuition",
+     "channel": "DeepLearningAI",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=SysgYptB198"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L08 Attention Model",
+     "channel": "DeepLearningAI",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=quoGRI-1l0A"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "C5W3L09 SpeechRecog",
+     "channel": "DeepLearningAI",
+     "min": 9,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=vm2SI8AJY0s"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N NLP with Deep Learning | 2023 | Lecture 8 - Self-Attention and Transformers",
+     "channel": "Stanford Online",
+     "min": 77,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LWMzyfvuehA"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code foundations",
+     "title": "Plugins in Claude Code + Claude Code Notes | Final Video | CampusX",
+     "channel": "CampusX",
+     "min": 35,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=4lfcbeihdJk"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Designing Claude Code",
+     "channel": "Anthropic",
+     "min": 12,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=vLIDHi-1PVU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Probability",
+     "title": "Lecture 9: Expectation, Indicator Random Variables, Linearity | Statistics 110 [Part 2 of 2, start at 0:25:00]",
+     "channel": "Harvard University",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LX2q356N2rU&t=1500s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The Main Ideas behind Probability Distributions",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=oI3hZJqXJuc"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The Normal Distribution, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=rzFX5NWojp0"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "StatQuest: Histograms, Clearly Explained",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=qBigTkBLU6g"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Pub/Sub & event-driven",
+     "title": "What is the Publisher Subscriber Model?",
+     "channel": "Gaurav Sen",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=FMhbR_kQeHw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Pub/Sub & event-driven",
+     "title": "What's an Event Driven System?",
+     "channel": "Gaurav Sen",
+     "min": 15,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=rJHTK2TfZ1I"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 26,
+   "week": 4,
+   "build": "Implement self-attention and one transformer block from scratch.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N NLP with Deep Learning | 2023 | Lecture 9 - Pretraining",
+     "channel": "Stanford Online",
+     "min": 79,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DGfCRXuNA2w"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Stanford CS224N | 2023 | Lecture 10 - Prompting, Reinforcement Learning from Human Feedback",
+     "channel": "Stanford Online",
+     "min": 76,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=SXpJ9EmG3s4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "The future of agentic coding with Claude Code",
+     "channel": "Anthropic",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=iF9iV4xponk"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Building and prototyping with Claude Code",
+     "channel": "Anthropic",
+     "min": 14,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DAQJvGjlgVM"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Building headless automation with Claude Code | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=dRsjO-88nBs"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Population and Estimated Parameters, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 15,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=vikkiwjQqfU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=SzZ6GpcfoQY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Kafka",
+     "title": "System Design: Apache Kafka In 3 Minutes",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=HZklgPkboro"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Kafka",
+     "title": "System Design: Why is Kafka fast?",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=UNUz1-msbOM"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 27,
+   "week": 4,
+   "build": "Follow Karpathy and build the tiny GPT on Shakespeare. Push it to GitHub.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "NLP",
+     "title": "Let's build GPT: from scratch, in code, spelled out.",
+     "channel": "Andrej Karpathy",
+     "min": 116,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Vibe coding in prod | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=fHWFF_pnqDk"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Conditional Probabilities, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=_IgyaD7vOOA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Bayes' Theorem, Clearly Explained!!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=9wCnvr7Xw4E"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Expected Values, Main Ideas!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=KLs_7b7SKi4"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Monolith vs microservices",
+     "title": "What is a MICROSERVICE ARCHITECTURE and what are its advantages?",
+     "channel": "Gaurav Sen",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=qYhRvH9tJKw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Monolith vs microservices",
+     "title": "What Are Microservices Really All About? (And When Not To Use It)",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=lTAcCNbJ7KE"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 28,
+   "week": 4,
+   "build": "WEEK 4 TEST. Fine-tune a small open model with LoRA on a toy dataset (Colab). Weekly demo: A mini GPT you trained yourself + a LoRA fine-tune.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "LLMs (how they are trained)",
+     "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training",
+     "channel": "Stanford Online",
+     "min": 107,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=VlA_jt_3Qc4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Lecture 7: Agentic Coding",
+     "channel": "Missing Semester",
+     "min": 60,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=sTdz6PZoAnw"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Expected Values for Continuous Variables!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 20,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=OSPr6G6Ka-U"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The Binomial Distribution and Test, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 16,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=J8jNoF-K8E8"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "API architecture styles",
+     "title": "Top 6 Most Popular API Architecture Styles",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=4vLxWqE94l4"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "API architecture styles",
+     "title": "Top 3 Things You Should Know About Webhooks!",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=x_jjhcDrISk"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 29,
+   "week": 5,
+   "build": "One-page note: pre-training vs fine-tuning vs RLHF vs reasoning models.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "LLMs (how they are trained)",
+     "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 5 - LLM tuning",
+     "channel": "Stanford Online",
+     "min": 108,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=PmW_TMQ3l0I"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Prompting 101 | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=ysPbXH0LpIE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "The Model Context Protocol (MCP)",
+     "channel": "Anthropic",
+     "min": 19,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CQywdSdi5iA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The Central Limit Theorem, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=YAlJCEDH2uY"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The standard error, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 12,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=XNgt7F6FqDU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Bootstrapping Main Ideas!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Confidence Intervals, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Distributed system patterns",
+     "title": "Top 7 Most-Used Distributed System Patterns",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=nH4qjmP2KEE"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 30,
+   "week": 5,
+   "build": "Call the Claude API from Python and get structured JSON output.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "LLMs (how they are trained)",
+     "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning",
+     "channel": "Stanford Online",
+     "min": 107,
+     "speed": "1.5x",
+     "url": "https://www.youtube.com/watch?v=k5Fh-UgTuCo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "What's next for AI agentic workflows ft. Andrew Ng of AI Fund",
+     "channel": "Sequoia Capital",
+     "min": 14,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=sal78ACtGTc"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Andrew Ng Explores The Rise Of AI Agents And Agentic Reasoning | BUILD 2024 Keynote",
+     "channel": "Snowflake Inc.",
+     "min": 27,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KrRD7r7y7NY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "The Future of AI Agents with Andrew Ng | Interrupt 26",
+     "channel": "LangChain",
+     "min": 32,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=OaRhpwz_TGM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Learn to build effective Agentic AI systems with Andrew Ng",
+     "channel": "DeepLearningAI",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=w7vqXL4PWEE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "MCP 201 | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 27,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=HNzH5Us1Rvg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Claude Code in depth (official Anthropic + MIT)",
+     "title": "Building with MCP and the Claude API",
+     "channel": "Anthropic",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=aZLr962R6Ag"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Hypothesis Testing and The Null Hypothesis, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 15,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=0oc49DyA3hU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Alternative Hypotheses: Main Ideas!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=5koKb5B_YWo"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "p-values: What they are and how to interpret them",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=vemZtEM63GY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Fault tolerance",
+     "title": "How to avoid a single point of failure in distributed systems ✅",
+     "channel": "Gaurav Sen",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=-BOysyYErLY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Fault tolerance",
+     "title": "8 Most Important Tips for Designing Fault-Tolerant System",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=3Lis4w4_bBc"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 31,
+   "week": 5,
+   "build": "Agentic pattern 1 - Reflection: draft -> critique -> revise loop.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "AI Dev 26 x SF: Andrew Ng: The Future of Software Engineering",
+     "channel": "DeepLearningAI",
+     "min": 19,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=g8um2AEf5ZA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Stanford CS230 | Autumn 2025 | Lecture 8: Agents, Prompts, and RAG",
+     "channel": "Stanford Online",
+     "min": 110,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=k1njvbBmfsw"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Other AI coding agents (Cursor, Codex, Windsurf)",
+     "title": "How Cursor is building the future of AI coding with Claude",
+     "channel": "Anthropic",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BGgsoIgbT_Y"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Other AI coding agents (Cursor, Codex, Windsurf)",
+     "title": "How Windsurf writes 90% of your code with an Agentic IDE - Kevin Hou, Windsurf",
+     "channel": "AI Engineer",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=bVNNvWq6dKo"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "How to calculate p-values",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 25,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=JQc3yx0-Q9E"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "p-hacking: What it is and how to avoid it!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 14,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=HDCOUXE3HMM"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Rate limiting",
+     "title": "Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling",
+     "channel": "ByteByteGo",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=YXkOdWBwqaA"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 32,
+   "week": 5,
+   "build": "Agentic pattern 2 - Tool use: agent that calls a calculator and a web-search tool.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs",
+     "channel": "Stanford Online",
+     "min": 109,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=h-7S6HNq0Vg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Other AI coding agents (Cursor, Codex, Windsurf)",
+     "title": "AI Dev 26 x SF | Ankit Mathur: The Coding Agent Multiverse of Madness",
+     "channel": "DeepLearningAI",
+     "min": 26,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=bDIB8jrNhHc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "WHAT IS UI/UX? And which to focus on",
+     "channel": "DesignCourse",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=SbVZCiYBVoU"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "The Sweet Tools of UI/UX Design",
+     "channel": "DesignCourse",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Gz7IhYEYGEA"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "The UI/UX of Hero Sections (Challenge)",
+     "channel": "DesignCourse",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=YNxCjIccPO8"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Statistical Power, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Rsc5znwR5FA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Covariance, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 22,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=qtaqvPAeEJY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Bloom filters",
+     "title": "Bloom Filters | Algorithms You Should Know #2 | Real-world Examples",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=V3pzxngeLqw"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 33,
+   "week": 5,
+   "build": "Agentic pattern 3 - Planning: agent splits a task into steps and runs them.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Full AI Prompting Course with Andrew Ng",
+     "channel": "DeepLearningAI",
+     "min": 149,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=8ib4Qnh2HFE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "The UI/UX of Card Design (Challenge)",
+     "channel": "DesignCourse",
+     "min": 17,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=jXEn5IFxmAc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "Learn Responsive Web Design (Challenge)",
+     "channel": "DesignCourse",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=TPNheq7g1P8"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "Designing Forms in Figma - UI/UX Challenge",
+     "channel": "DesignCourse",
+     "min": 23,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=EKjCC4PwjFo"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Pearson's Correlation, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 19,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=xZ_z8KWkhXE"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Sessions vs JWT",
+     "title": "Session Vs JWT: The Differences You May Not Know!",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=fyTxwIa-1U0"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 34,
+   "week": 5,
+   "build": "Agentic pattern 4 - Multi-agent: researcher agent + writer agent.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Andrej Karpathy: Software Is Changing (Again)",
+     "channel": "Y Combinator",
+     "min": 40,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Andrej Karpathy: From Vibe Coding to Agentic Engineering w/ Stephanie Zhan",
+     "channel": "Sequoia Capital",
+     "min": 30,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=96jN2OCOfLs"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "How We Build Effective Agents: Barry Zhang, Anthropic",
+     "channel": "AI Engineer",
+     "min": 15,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=D7_ipDqhtwk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Building more effective AI agents",
+     "channel": "Anthropic",
+     "min": 19,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Tips for building AI agents",
+     "channel": "Anthropic",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=LP5OCa20Zpg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Prompting for Agents | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 29,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XSZP9GhhuAc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "Using Generative AI in UI/UX Design",
+     "channel": "DesignCourse",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=opMic9UdFo8"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "The UI/UX of Light / Dark Mode Design (Challenge)",
+     "channel": "DesignCourse",
+     "min": 14,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=wqTZuEQ2P-s"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "Designing Dashboards in Figma | UI/UX Challenge",
+     "channel": "DesignCourse",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=C95S7gW2-_U"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "The Essence of Linear Regression!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 32,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=aFDOzpTeg0s"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "OAuth 2 & password storage",
+     "title": "OAuth 2 Explained In Simple Terms",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=ZV5yTm4pT8g"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "OAuth 2 & password storage",
+     "title": "System Design: How to store passwords in the database?",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=zt8Cocdy15c"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 35,
+   "week": 5,
+   "build": "WEEK 5 TEST. Demo: research agent with tools. Weekly demo: A research agent that uses tools.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "Agentic Engineering: Working With AI, Not Just Using It — Brendan O'Leary",
+     "channel": "AI Engineer",
+     "min": 27,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BEKc4P87XKo"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Agentic Engineering",
+     "title": "AI Dev 26 x SF | Paul Everitt: The Shift to Agentic Engineering",
+     "channel": "DeepLearningAI",
+     "min": 28,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=n366hY4JZ9U"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "Context engineering explained: What every AI developer should know",
+     "channel": "Google Cloud Tech",
+     "min": 10,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "How we solved Context Management in Agents — Sally-Ann Delucia",
+     "channel": "AI Engineer",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=esY99nYXxR4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF | Brandon Waselnuk: Building the Context Engine AI Agents Need",
+     "channel": "DeepLearningAI",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_w3WSNr6lO4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF: Emma McGrattan: Engineering the Context Layer",
+     "channel": "DeepLearningAI",
+     "min": 15,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_34LbyYNoqU"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "UI / UX design",
+     "title": "AI Dev 26 x SF | Atai Barkai: Fullstack Agents & Generative UI with AG UI",
+     "channel": "DeepLearningAI",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=EeyLHsND5i0"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 1 - Introduction",
+     "channel": "Visual Studio Code",
+     "min": 1,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=4-LwodVujTg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 2 - Getting Started",
+     "channel": "Visual Studio Code",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=JdMkZUePkSE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 3 - Running Tests",
+     "channel": "Visual Studio Code",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DcVYaZ8QDsw"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 4 - Writing Tests",
+     "channel": "Visual Studio Code",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=GKG9g_JGZPc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 5 - Debugging Tests",
+     "channel": "Visual Studio Code",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=oYCSzYG-Bbg"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get started with end-to-end testing: Playwright | Episode 6 - Running Tests on CI",
+     "channel": "Visual Studio Code",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=gRXPp6RuExU"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Get Started with Playwright and VS Code (2025 edition)",
+     "channel": "Playwright",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=WvsLGZnHmzw"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Linear Regression, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 27,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=7ArmBVF2dCs"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Multiple Regression, Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=zITIFTsivN8"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "In Statistics, Probability is not Likelihood.",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=pYxNSUDSFH4"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "API security & pagination",
+     "title": "Top 12 Tips For API Security",
+     "channel": "ByteByteGo",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=6WZ6S-qmtqY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "API security & pagination",
+     "title": "API Pagination: Making Billions of Products Scrolling Possible",
+     "channel": "ByteByteGo",
+     "min": 3,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=14K_a2kKTxU"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 36,
+   "week": 6,
+   "build": "RAG: chunk and embed documents, vector search, answer with citations.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF | Eli Schilling: Hands On Agent Context & Memory Engineering with Oracle AI Database",
+     "channel": "DeepLearningAI",
+     "min": 51,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=qEUxIvaIgsg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "A Genius With Amnesia - Victor Savkin, Nx",
+     "channel": "AI Engineer",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=jVjt-2g8NMY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "How I deleted 95% of my agent skills and got better results — Nick Nisi, WorkOS",
+     "channel": "AI Engineer",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=vy7o1g2iHY8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "Tokens Should Have Jobs — Katelyn Lesse & Angela Jiang, Anthropic",
+     "channel": "AI Engineer",
+     "min": 13,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=PXj0p_mW9nI"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Giving UI Reviews to Coding Agents - Playwright CLI",
+     "channel": "Playwright",
+     "min": 2,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2YWPJjOa-2w"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Playwright CLI vs MCP - a new tool for your coding agent",
+     "channel": "Playwright",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Be0ceKN81S8"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Getting started with Playwright CLI",
+     "channel": "Playwright",
+     "min": 7,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=n8WcdfGQWdU"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "[LAB]: How to Heal Failing Playwright Tests Automatically with the Healer Agent",
+     "channel": "Playwright",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=PKZsdyAuuPc"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Playwright Testing Agents: under the hood",
+     "channel": "Playwright",
+     "min": 32,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=HLegcP8qxVY"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Playwright v1.56: From MCP to Playwright Agents",
+     "channel": "Playwright",
+     "min": 6,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=_AifxZGxwuk"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Maximum Likelihood, clearly explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=XepXtl9YKwc"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Maximum Likelihood For the Normal Distribution, step-by-step!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 20,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=Dn6b9fCIUpM"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Odds and Log(Odds), Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 12,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=ARfXDSkQf1Y"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Containers & Docker",
+     "title": "System Design: Why Is Docker Important?",
+     "channel": "ByteByteGo",
+     "min": 4,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=QEzbZKtLi-g"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 37,
+   "week": 6,
+   "build": "Context engineering: add memory, summarisation and a context budget to your agent.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI prompt engineering: A deep dive",
+     "channel": "Anthropic",
+     "min": 77,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=T9aRN5JkmL8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF | Carter Rabasa: File Systems Are the New Primitive for AI Agents",
+     "channel": "DeepLearningAI",
+     "min": 33,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=okSgumIGLBY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF | Jeff Huber: Everything You Need to Know About Agentic Search",
+     "channel": "DeepLearningAI",
+     "min": 23,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=DvDnGlvGQCk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Context Engineering",
+     "title": "AI Dev 26 x SF | Jerry Liu: My Agent Can't Read a PDF?",
+     "channel": "DeepLearningAI",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=80vV6fGIlWo"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Let AI Explore Your Site & Write Tests with Playwright MCP!",
+     "channel": "Playwright",
+     "min": 5,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=IixdI2bTR1g"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "How to Generate Playwright Tests using MCP + Copilot",
+     "channel": "Playwright",
+     "min": 3,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=AaCj939XIQ4"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Playwright MCP: How AI Agents Can Control Your Browser",
+     "channel": "Playwright",
+     "min": 2,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2716IUeCIQo"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Lecture 4: Debugging and Profiling [Part 1 of 2, from the start]",
+     "channel": "Missing Semester",
+     "min": 36,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=8VYT9TcUmKs"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Statistics",
+     "title": "Odds Ratios and Log(Odds Ratios), Clearly Explained!!!",
+     "channel": "StatQuest with Josh Starmer",
+     "min": 16,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=8nm0G-1uJzA"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "Large Language Models explained briefly",
+     "channel": "3Blue1Brown",
+     "min": 8,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Kubernetes",
+     "title": "Kubernetes Explained in 6 Minutes | k8s Architecture",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=TlHvYWVUZyc"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 38,
+   "week": 6,
+   "build": "Build a minimal agent harness: loop, tool registry, stop conditions, logs.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Harnesses in AI: A Deep Dive — Tejas Kumar, IBM",
+     "channel": "AI Engineer",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=C_GG5g38vLU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Harness Engineering: How to Build Software When Humans Steer, Agents Execute — Ryan Lopopolo, OpenAI",
+     "channel": "AI Engineer",
+     "min": 46,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=am_oeAoUhew"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "The Model Was Right. The Harness Failed. — Vinoth Govindarajan, OpenAI",
+     "channel": "AI Engineer",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=BInpv7lGp1o"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "What if the harness mattered more than the model? - Aditya Bhargava, Etsy",
+     "channel": "AI Engineer",
+     "min": 32,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2e9ANoOEn28"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Harness Engineering: Building the Production Cage for Powerful Domain Agents — Mike Chambers, AWS",
+     "channel": "AI Engineer",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=gxVZ_1tuuq4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Skills are new features: Building Skill-Centric Harness — Yogendra Miraje, FactSet",
+     "channel": "AI Engineer",
+     "min": 17,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=7jjudsEhBtM"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Lecture 4: Debugging and Profiling [Part 2 of 2, start at 0:36:00]",
+     "channel": "Missing Semester",
+     "min": 36,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=8VYT9TcUmKs&t=2190s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+     "channel": "3Blue1Brown",
+     "min": 27,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=wjZofJX0v4M"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "CI/CD & deployments",
+     "title": "CI/CD In 5 Minutes | Is It Worth The Hassle: Crash Course System Design #2",
+     "channel": "ByteByteGo",
+     "min": 6,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=42UP1fxi2SY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "CI/CD & deployments",
+     "title": "Top 5 Most-Used Deployment Strategies",
+     "channel": "ByteByteGo",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=AWVTKBUnoIg"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 39,
+   "week": 6,
+   "build": "Add guardrails and a human-approval step to your harness.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Loop Engineering from First Principles — Kyle Mistele, HumanLayer",
+     "channel": "AI Engineer",
+     "min": 18,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=xIt_mTQp6mY"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Every Harness Will Become A Claw — Sam Bhagwat, Mastra",
+     "channel": "AI Engineer",
+     "min": 16,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=8qWIPUia2O8"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Agent Frameworks Considered Harmful — Rémi Louf, .txt",
+     "channel": "AI Engineer",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KHudyx5wW3U"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Rethinking how we Scaffold AI Agents - Rahul Sengottuvelu, Ramp",
+     "channel": "AI Engineer",
+     "min": 17,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-rsTkYgnNzM"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "How Codex Works — Dominik Kundel, OpenAI",
+     "channel": "AI Engineer",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=shRR1e2HXMk"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Anthropic Workshop: Build Agents That Run for Hours — Ash Prabaker & Andrew Wilson",
+     "channel": "AI Engineer",
+     "min": 76,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=mR-WAvEPRwE"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Lecture 9: Code Quality [Part 1 of 2, from the start]",
+     "channel": "Missing Semester",
+     "min": 38,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XBiLUNx84CQ"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+     "channel": "3Blue1Brown",
+     "min": 26,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Observability & reliability",
+     "title": "DevOps vs SRE vs Platform Engineering | Clear Big Misconceptions",
+     "channel": "ByteByteGo",
+     "min": 5,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=an8SrFtJBdM"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 40,
+   "week": 6,
+   "build": "Write a Claude Code skill and a hook for your own repo; document them.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Harness Engineering",
+     "title": "Give Your Agent a Computer — Nico Albanese, Vercel",
+     "channel": "AI Engineer",
+     "min": 69,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=wflNENRSUb4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Why we built—and donated—the Model Context Protocol (MCP)",
+     "channel": "Anthropic",
+     "min": 36,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=PLyCki2K0Lg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "MCP 201 | Code w/ Claude",
+     "channel": "Anthropic",
+     "min": 27,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=HNzH5Us1Rvg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Building Blocks for Tomorrow’s AI Agents",
+     "channel": "Anthropic",
+     "min": 29,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=oDks2gVHu4k"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Testing & debugging",
+     "title": "Lecture 9: Code Quality [Part 2 of 2, start at 0:37:00]",
+     "channel": "Missing Semester",
+     "min": 38,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XBiLUNx84CQ&t=2250s"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "How might LLMs store facts | Deep Learning Chapter 7",
+     "channel": "3Blue1Brown",
+     "min": 23,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Back-of-the-envelope estimation",
+     "title": "Back-Of-The-Envelope Estimation / Capacity Planning",
+     "channel": "ByteByteGo",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=UC5xf8FbdJc"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Back-of-the-envelope estimation",
+     "title": "Capacity Planning and Estimation: How much data does YouTube store daily?",
+     "channel": "Gaurav Sen",
+     "min": 13,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=0myM0k1mjZw"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 41,
+   "week": 6,
+   "build": "Build an MCP server with 2 tools and connect it to Claude Code.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Building and evaluating AI Agents — Sayash Kapoor, AI Snake Oil",
+     "channel": "AI Engineer",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=d5EltXhbcfA"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "AI Dev 26 x SF | Ara Khan: Evals Are Broken Use Them Anyway",
+     "channel": "DeepLearningAI",
+     "min": 25,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=fAfuQN0WwFE"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "\"The biggest challenge in your stack? Evals, Evals, Evals\" - 2026 State of AI Engineering results",
+     "channel": "AI Engineer",
+     "min": 20,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=RGe6EjucbzI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "How agent o11y differs from traditional o11y — Phil Hetzel, Braintrust",
+     "channel": "AI Engineer",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=XBaznoTRDFI"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "From Chaos to Choreography: Multi-Agent Orchestration Patterns That Actually Work — Sandipan Bhaumik",
+     "channel": "AI Engineer",
+     "min": 26,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=2czYyrTzILg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Why We Killed Our Multi-Agent Pipeline — Subbiah Sethuraman and Abhilash Asokan, ZS Associates",
+     "channel": "AI Engineer",
+     "min": 15,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=u6jJcIFDLE4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "AI Dev 26 x SF | Vlad Luzin: Herding Cats—The Hidden Challenges of Multi-Agent Autonomy",
+     "channel": "DeepLearningAI",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=B4QV7xohF40"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Shipping quality code",
+     "title": "Lecture 6: Packaging and Shipping Code",
+     "channel": "Missing Semester",
+     "min": 63,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=KBMiB-8P4Ns"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "But what is cross-entropy? | Compression is Intelligence Part 2",
+     "channel": "3Blue1Brown",
+     "min": 34,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "System design interview framework",
+     "title": "System Design Interview: A Step-By-Step Guide",
+     "channel": "ByteByteGo",
+     "min": 10,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=i7twT3x5yv8"
+    }
+   ],
+   "kind": "normal"
+  },
+  {
+   "day": 42,
+   "week": 6,
+   "build": "WEEK 6 TEST. Build an eval set (20 cases) for your agent and measure the pass rate. Weekly demo: An agent with RAG, memory, guardrails and an eval score.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "AI Dev 26 x SF | Tushar Jain: Shipping Agents Safely, Boundaries That Actually Work",
+     "channel": "DeepLearningAI",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=1OZrOnz8kM0"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "AI Dev 26 x SF | Melissa Herrera: Your Agents Should Be Durable",
+     "channel": "DeepLearningAI",
+     "min": 28,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=T-E5YF432Qw"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Claude Managed Agents and Evolution of Agentic Surfaces — Gagan Bhat & Isabella Kai He, Anthropic",
+     "channel": "AI Engineer",
+     "min": 31,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=K0X9QDRkIdg"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "The Agent Development Life Cycle — Zack Reneau-Wedeen, Sierra",
+     "channel": "AI Engineer",
+     "min": 19,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=0vBKv9yAQi4"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "Lessons on AI agents from Claude Plays Pokemon",
+     "channel": "Anthropic",
+     "min": 45,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=CXhYDOvgpuU"
+    },
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "AI Dev 26 x SF: Jean-Marie John-Mathews: Red Teaming LLM Applications Systematically",
+     "channel": "DeepLearningAI",
+     "min": 14,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=Y8h43EEdOrA"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Shipping quality code",
+     "title": "AI Dev 26 x SF | Erik Thorelli: Deploying AI Code Review at Scale",
+     "channel": "DeepLearningAI",
+     "min": 30,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=zbuf9J5KgOM"
+    },
+    {
+     "block": "Claude Code & Dev (1 hr)",
+     "topic": "Shipping quality code",
+     "title": "In the Land of AI Agents, the Verifiers Are King — Tariq Shaukat, Sonar",
+     "channel": "AI Engineer",
+     "min": 19,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=VrpEyglYgeU"
+    },
+    {
+     "block": "Maths (35 min)",
+     "topic": "Maths of Transformers & LLMs",
+     "title": "But how do AI images and videos actually work? | Guest video by Welch Labs",
+     "channel": "3Blue1Brown",
+     "min": 37,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: URL shortener",
+     "title": "How Does a URL Shortener Work?",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=HHUi8F_qAXM"
+    }
+   ],
+   "kind": "demo"
+  },
+  {
+   "day": 43,
+   "week": 7,
+   "build": "Add tracing and cost tracking; fix the top failure your evals found.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "AI / ML (2 hrs)",
+     "topic": "Building Agents (MCP, evals, production)",
+     "title": "\"I've never seen anything scarier than an LLM with tool calls.\" — Erik Meijer aka @HeadinTheBox",
+     "channel": "AI Engineer",
+     "min": 21,
+     "speed": "1.25x",
+     "url": "https://www.youtube.com/watch?v=-CnA2lGfymY"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: chat system",
+     "title": "FAANG System Design Interview: Design A Chat System (WhatsApp, Facebook Messenger, Discord, Slack)",
+     "channel": "ByteByteGo",
+     "min": 9,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=okrR1KXNLtA"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: chat system",
+     "title": "WHATSAPP System Design: Chat Messaging Systems for Interviews",
+     "channel": "Gaurav Sen",
+     "min": 25,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=vvhC64hQZMk"
+    }
+   ],
+   "kind": "normal",
+   "notes": [
+    "No videos today: build your project with Claude Code.",
+    "No video today: revision quiz and practice problems."
+   ]
+  },
+  {
+   "day": 44,
+   "week": 7,
+   "build": "CAPSTONE build: an end-to-end agent product (UI + agent + tests + README).",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: news feed",
+     "title": "Designing INSTAGRAM: System Design of News Feed",
+     "channel": "Gaurav Sen",
+     "min": 24,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=QmX2NPkJTKg"
+    }
+   ],
+   "kind": "capstone",
+   "notes": [
+    "No videos today: work on your capstone and demo it.",
+    "No videos today: build your project with Claude Code.",
+    "No video today: revision quiz and practice problems."
+   ]
+  },
+  {
+   "day": 45,
+   "week": 7,
+   "build": "CAPSTONE demo day: 15-minute presentation, code review, final assessment.",
+   "buildMin": 90,
+   "items": [
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: video streaming",
+     "title": "System Design: Design YouTube",
+     "channel": "ByteByteGo",
+     "min": 7,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=jWRW2xGMqSw"
+    },
+    {
+     "block": "System Design (15 min)",
+     "topic": "Case study: video streaming",
+     "title": "How NETFLIX onboards new content: Video Processing at scale 🎥",
+     "channel": "Gaurav Sen",
+     "min": 11,
+     "speed": "1x",
+     "url": "https://www.youtube.com/watch?v=x9Hrn0oNmJM"
+    }
+   ],
+   "kind": "capstone",
+   "notes": [
+    "No videos today: work on your capstone and demo it.",
+    "No videos today: build your project with Claude Code.",
+    "No video today: revision quiz and practice problems."
+   ]
+  }
+ ],
+ "terms": {
+  "1": {
+   "topic": "How the internet works",
+   "video": "https://www.youtube.com/watch?v=sMHzfigUxz4",
+   "terms": [
+    {
+     "term": "Client-server",
+     "meaning": "A client (browser/app) asks; a server answers.",
+     "example": "Opening google.com: your laptop is the client, Google runs the servers."
+    },
+    {
+     "term": "IP address",
+     "meaning": "The numeric address of a machine on a network.",
+     "example": ""
+    },
+    {
+     "term": "Packet",
+     "meaning": "A small chunk of data sent across the network.",
+     "example": ""
+    }
+   ]
+  },
+  "2": {
+   "topic": "DNS",
+   "video": "https://www.youtube.com/watch?v=27r4Bzuj5NQ",
+   "terms": [
+    {
+     "term": "DNS",
+     "meaning": "The internet phone book: turns a name (google.com) into an IP address.",
+     "example": "Changing a website host takes time to \"propagate\" because of DNS TTLs."
+    },
+    {
+     "term": "TTL",
+     "meaning": "How long an answer may be cached before asking again.",
+     "example": ""
+    }
+   ]
+  },
+  "3": {
+   "topic": "HTTP & HTTPS",
+   "video": "https://www.youtube.com/watch?v=WvSVSbGo0wI",
+   "terms": [
+    {
+     "term": "HTTP",
+     "meaning": "The request/response language of the web (GET, POST, ...).",
+     "example": "The padlock in the browser bar means HTTPS."
+    },
+    {
+     "term": "HTTPS / TLS",
+     "meaning": "HTTP encrypted with TLS so nobody in between can read or change it.",
+     "example": ""
+    }
+   ]
+  },
+  "4": {
+   "topic": "HTTP status codes & versions",
+   "video": "https://www.youtube.com/watch?v=qmpUfWN7hh4",
+   "terms": [
+    {
+     "term": "Status code",
+     "meaning": "A 3-digit result: 2xx ok, 3xx redirect, 4xx your mistake, 5xx server mistake.",
+     "example": "404 Not Found, 500 Internal Server Error, 429 Too Many Requests."
+    },
+    {
+     "term": "HTTP/2, HTTP/3",
+     "meaning": "Newer versions that send many requests over one connection, faster.",
+     "example": ""
+    }
+   ]
+  },
+  "5": {
+   "topic": "APIs & REST",
+   "video": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+   "terms": [
+    {
+     "term": "API",
+     "meaning": "A contract that lets one program use another.",
+     "example": "GET /users/42 returns user 42; retrying a payment must be idempotent."
+    },
+    {
+     "term": "REST",
+     "meaning": "API style built on URLs (resources) and HTTP verbs.",
+     "example": ""
+    },
+    {
+     "term": "Idempotent",
+     "meaning": "Doing it twice has the same effect as once (PUT, DELETE).",
+     "example": ""
+    }
+   ]
+  },
+  "6": {
+   "topic": "GraphQL & gRPC",
+   "video": "https://www.youtube.com/watch?v=yWzKJPw_VzM",
+   "terms": [
+    {
+     "term": "GraphQL",
+     "meaning": "Client asks for exactly the fields it needs in one query.",
+     "example": "GitHub offers a GraphQL API; microservices often talk gRPC internally."
+    },
+    {
+     "term": "gRPC",
+     "meaning": "Fast binary RPC between services, defined by .proto files.",
+     "example": ""
+    }
+   ]
+  },
+  "7": {
+   "topic": "Latency & throughput",
+   "video": "https://www.youtube.com/watch?v=FqR5vESuKe0",
+   "terms": [
+    {
+     "term": "Latency",
+     "meaning": "How long one request takes.",
+     "example": "Reading RAM ~100 ns, a disk seek ~10 ms, a round trip US-Europe ~150 ms."
+    },
+    {
+     "term": "Throughput",
+     "meaning": "How many requests per second the system handles.",
+     "example": ""
+    },
+    {
+     "term": "Bandwidth",
+     "meaning": "Maximum data per second a link can carry.",
+     "example": ""
+    }
+   ]
+  },
+  "8": {
+   "topic": "Scaling up vs out",
+   "video": "https://www.youtube.com/watch?v=xpDnVSmNFX0",
+   "terms": [
+    {
+     "term": "Vertical scaling",
+     "meaning": "Buy a bigger machine.",
+     "example": "Most web apps scale out behind a load balancer."
+    },
+    {
+     "term": "Horizontal scaling",
+     "meaning": "Add more machines and split the work.",
+     "example": ""
+    }
+   ]
+  },
+  "9": {
+   "topic": "Load balancing",
+   "video": "https://www.youtube.com/watch?v=K0Ta65OqQkY",
+   "terms": [
+    {
+     "term": "Load balancer",
+     "meaning": "Spreads incoming requests across many servers.",
+     "example": "AWS ALB, Nginx, HAProxy."
+    },
+    {
+     "term": "Round robin / least connections",
+     "meaning": "Common rules for picking the next server.",
+     "example": ""
+    },
+    {
+     "term": "Health check",
+     "meaning": "LB stops sending traffic to a server that fails checks.",
+     "example": ""
+    }
+   ]
+  },
+  "10": {
+   "topic": "Proxy, reverse proxy, API gateway",
+   "video": "https://www.youtube.com/watch?v=RqfaTIWc3LQ",
+   "terms": [
+    {
+     "term": "Forward proxy",
+     "meaning": "Sits in front of clients (e.g., office internet filter).",
+     "example": "Nginx as reverse proxy; Kong / AWS API Gateway."
+    },
+    {
+     "term": "Reverse proxy",
+     "meaning": "Sits in front of servers (TLS, caching, routing).",
+     "example": ""
+    },
+    {
+     "term": "API gateway",
+     "meaning": "One front door for many APIs: auth, rate limits, routing.",
+     "example": ""
+    }
+   ]
+  },
+  "11": {
+   "topic": "Caching",
+   "video": "https://www.youtube.com/watch?v=zw7VwIlkPPc",
+   "terms": [
+    {
+     "term": "Cache",
+     "meaning": "A fast copy of data kept close to where it is used.",
+     "example": "Redis in front of a database; browser cache."
+    },
+    {
+     "term": "Hit / miss",
+     "meaning": "Found in cache vs had to go to the slow source.",
+     "example": ""
+    },
+    {
+     "term": "LRU eviction",
+     "meaning": "When full, throw out the least recently used item.",
+     "example": ""
+    }
+   ]
+  },
+  "12": {
+   "topic": "Cache strategies & pitfalls",
+   "video": "https://www.youtube.com/watch?v=wh98s0XhMmQ",
+   "terms": [
+    {
+     "term": "Cache-aside",
+     "meaning": "App reads cache, on miss loads DB and fills cache.",
+     "example": "A product page going viral after its cache expired."
+    },
+    {
+     "term": "Write-through",
+     "meaning": "Write cache and DB together.",
+     "example": ""
+    },
+    {
+     "term": "Cache stampede",
+     "meaning": "Many requests miss at once and hammer the DB.",
+     "example": ""
+    }
+   ]
+  },
+  "13": {
+   "topic": "CDN",
+   "video": "https://www.youtube.com/watch?v=RI9np1LWzqw",
+   "terms": [
+    {
+     "term": "CDN",
+     "meaning": "Servers worldwide that keep copies of static files near users.",
+     "example": "Cloudflare / CloudFront serve images and JS for most big sites."
+    },
+    {
+     "term": "Edge location",
+     "meaning": "A CDN server close to the user.",
+     "example": ""
+    }
+   ]
+  },
+  "14": {
+   "topic": "SQL vs NoSQL",
+   "video": "https://www.youtube.com/watch?v=xQnIN9bW0og",
+   "terms": [
+    {
+     "term": "Relational DB",
+     "meaning": "Tables with fixed schema and joins (Postgres, MySQL).",
+     "example": "Bank ledger in Postgres; user sessions in Redis; catalog in MongoDB."
+    },
+    {
+     "term": "NoSQL",
+     "meaning": "Key-value, document, wide-column or graph stores; flexible schema.",
+     "example": ""
+    },
+    {
+     "term": "Schema",
+     "meaning": "The shape of your data.",
+     "example": ""
+    }
+   ]
+  },
+  "15": {
+   "topic": "ACID transactions",
+   "video": "https://www.youtube.com/watch?v=GAe5oB742dw",
+   "terms": [
+    {
+     "term": "Transaction",
+     "meaning": "A group of writes that succeed or fail together.",
+     "example": "Money transfer: debit and credit must both happen or neither."
+    },
+    {
+     "term": "ACID",
+     "meaning": "Atomic, Consistent, Isolated, Durable.",
+     "example": ""
+    },
+    {
+     "term": "Isolation level",
+     "meaning": "How much concurrent transactions can see of each other.",
+     "example": ""
+    }
+   ]
+  },
+  "16": {
+   "topic": "Indexes & query speed",
+   "video": "https://www.youtube.com/watch?v=BHwzDmr6d7s",
+   "terms": [
+    {
+     "term": "Index",
+     "meaning": "A sorted lookup structure so the DB need not scan every row.",
+     "example": "Adding an index on email makes login lookup go from seconds to ms."
+    },
+    {
+     "term": "Query plan",
+     "meaning": "How the DB decides to execute your SQL (EXPLAIN).",
+     "example": ""
+    }
+   ]
+  },
+  "17": {
+   "topic": "Replication",
+   "video": "https://www.youtube.com/watch?v=GeGxgmPTe4c",
+   "terms": [
+    {
+     "term": "Leader-follower",
+     "meaning": "One node takes writes, copies them to followers.",
+     "example": "Postgres streaming replication; \"my profile change did not show yet\"."
+    },
+    {
+     "term": "Read replica",
+     "meaning": "A follower used to serve reads.",
+     "example": ""
+    },
+    {
+     "term": "Replication lag",
+     "meaning": "Followers can be a little behind.",
+     "example": ""
+    }
+   ]
+  },
+  "18": {
+   "topic": "Sharding / partitioning",
+   "video": "https://www.youtube.com/watch?v=5faMjKuB9bc",
+   "terms": [
+    {
+     "term": "Sharding",
+     "meaning": "Split one big table across many databases.",
+     "example": "Instagram shards users by user ID."
+    },
+    {
+     "term": "Partition key",
+     "meaning": "The field that decides which shard a row lives in.",
+     "example": ""
+    },
+    {
+     "term": "Hotspot",
+     "meaning": "One shard getting far more traffic than others.",
+     "example": ""
+    }
+   ]
+  },
+  "19": {
+   "topic": "Consistent hashing",
+   "video": "https://www.youtube.com/watch?v=UF9Iqmg94tk",
+   "terms": [
+    {
+     "term": "Consistent hashing",
+     "meaning": "Maps keys to servers so adding/removing a server moves only a few keys.",
+     "example": "Used by DynamoDB, Cassandra, CDNs."
+    },
+    {
+     "term": "Virtual nodes",
+     "meaning": "Each server appears many times on the ring to balance load.",
+     "example": ""
+    }
+   ]
+  },
+  "20": {
+   "topic": "CAP theorem",
+   "video": "https://www.youtube.com/watch?v=BHqjEjzAicA",
+   "terms": [
+    {
+     "term": "CAP",
+     "meaning": "In a network split you must choose Consistency or Availability.",
+     "example": "Banking prefers consistency; social feeds prefer availability."
+    },
+    {
+     "term": "Partition tolerance",
+     "meaning": "System keeps working when nodes cannot talk.",
+     "example": ""
+    }
+   ]
+  },
+  "21": {
+   "topic": "Consistency models",
+   "video": "https://www.youtube.com/watch?v=m4q7VkgDWrM",
+   "terms": [
+    {
+     "term": "Strong consistency",
+     "meaning": "Every read sees the latest write.",
+     "example": "Like counts on a post can lag for a second - eventual consistency."
+    },
+    {
+     "term": "Eventual consistency",
+     "meaning": "Reads catch up a little later.",
+     "example": ""
+    },
+    {
+     "term": "BASE",
+     "meaning": "Basically Available, Soft state, Eventually consistent.",
+     "example": ""
+    }
+   ]
+  },
+  "22": {
+   "topic": "Scaling databases",
+   "video": "https://www.youtube.com/watch?v=_1IKwnbscQU",
+   "terms": [
+    {
+     "term": "Denormalisation",
+     "meaning": "Store duplicate data to avoid expensive joins.",
+     "example": "Seven common strategies to scale a database."
+    },
+    {
+     "term": "Connection pooling",
+     "meaning": "Reuse DB connections instead of opening new ones.",
+     "example": ""
+    },
+    {
+     "term": "Materialised view",
+     "meaning": "Pre-computed query result stored as a table.",
+     "example": ""
+    }
+   ]
+  },
+  "23": {
+   "topic": "Key-value stores & Redis",
+   "video": "https://www.youtube.com/watch?v=z_NbVtbgBJw",
+   "terms": [
+    {
+     "term": "Key-value store",
+     "meaning": "Get/put by key, extremely fast.",
+     "example": "Redis for sessions, leaderboards, rate limits."
+    },
+    {
+     "term": "In-memory",
+     "meaning": "Data held in RAM for speed (optionally persisted).",
+     "example": ""
+    }
+   ]
+  },
+  "24": {
+   "topic": "Message queues",
+   "video": "https://www.youtube.com/watch?v=oUJbuFMyBDk",
+   "terms": [
+    {
+     "term": "Message queue",
+     "meaning": "A buffer where producers drop jobs and consumers pick them up.",
+     "example": "Sending emails in the background with RabbitMQ / SQS."
+    },
+    {
+     "term": "Producer / consumer",
+     "meaning": "Who sends vs who processes.",
+     "example": ""
+    },
+    {
+     "term": "Back-pressure",
+     "meaning": "Slowing producers when consumers fall behind.",
+     "example": ""
+    }
+   ]
+  },
+  "25": {
+   "topic": "Pub/Sub & event-driven",
+   "video": "https://www.youtube.com/watch?v=FMhbR_kQeHw",
+   "terms": [
+    {
+     "term": "Pub/Sub",
+     "meaning": "Publishers emit events; any number of subscribers receive them.",
+     "example": "\"OrderPlaced\" event triggers billing, email and analytics separately."
+    },
+    {
+     "term": "Event-driven architecture",
+     "meaning": "Services react to events instead of calling each other directly.",
+     "example": ""
+    }
+   ]
+  },
+  "26": {
+   "topic": "Kafka",
+   "video": "https://www.youtube.com/watch?v=HZklgPkboro",
+   "terms": [
+    {
+     "term": "Topic",
+     "meaning": "A named stream of events.",
+     "example": "LinkedIn, Uber, Netflix pipe billions of events through Kafka."
+    },
+    {
+     "term": "Partition",
+     "meaning": "A topic is split into ordered logs for parallelism.",
+     "example": ""
+    },
+    {
+     "term": "Offset / consumer group",
+     "meaning": "Position in the log; group of consumers sharing the work.",
+     "example": ""
+    }
+   ]
+  },
+  "27": {
+   "topic": "Monolith vs microservices",
+   "video": "https://www.youtube.com/watch?v=qYhRvH9tJKw",
+   "terms": [
+    {
+     "term": "Monolith",
+     "meaning": "One deployable app holding all features.",
+     "example": "Start with a monolith; split when teams and scale demand it."
+    },
+    {
+     "term": "Microservice",
+     "meaning": "Small independent service owning one business capability.",
+     "example": ""
+    },
+    {
+     "term": "Service boundary",
+     "meaning": "Where one service ends and another starts.",
+     "example": ""
+    }
+   ]
+  },
+  "28": {
+   "topic": "API architecture styles",
+   "video": "https://www.youtube.com/watch?v=4vLxWqE94l4",
+   "terms": [
+    {
+     "term": "Synchronous call",
+     "meaning": "Caller waits for the answer (REST, gRPC).",
+     "example": "Stripe sends a webhook when a payment succeeds."
+    },
+    {
+     "term": "Asynchronous call",
+     "meaning": "Caller sends and moves on (queues, events, webhooks).",
+     "example": ""
+    },
+    {
+     "term": "Webhook",
+     "meaning": "Server calls YOUR URL when something happens.",
+     "example": ""
+    }
+   ]
+  },
+  "29": {
+   "topic": "Distributed system patterns",
+   "video": "https://www.youtube.com/watch?v=nH4qjmP2KEE",
+   "terms": [
+    {
+     "term": "Circuit breaker",
+     "meaning": "Stop calling a failing service for a while.",
+     "example": "Netflix Hystrix popularised circuit breakers."
+    },
+    {
+     "term": "Retry with backoff",
+     "meaning": "Retry with growing waits plus jitter.",
+     "example": ""
+    },
+    {
+     "term": "Saga",
+     "meaning": "A long transaction split into steps with compensating undo steps.",
+     "example": ""
+    }
+   ]
+  },
+  "30": {
+   "topic": "Fault tolerance",
+   "video": "https://www.youtube.com/watch?v=-BOysyYErLY",
+   "terms": [
+    {
+     "term": "SPOF",
+     "meaning": "Single point of failure: one part whose failure takes everything down.",
+     "example": "Two availability zones so one data-centre outage does not stop you."
+    },
+    {
+     "term": "Redundancy",
+     "meaning": "Run spares.",
+     "example": ""
+    },
+    {
+     "term": "Failover",
+     "meaning": "Switching automatically to the spare.",
+     "example": ""
+    }
+   ]
+  },
+  "31": {
+   "topic": "Rate limiting",
+   "video": "https://www.youtube.com/watch?v=YXkOdWBwqaA",
+   "terms": [
+    {
+     "term": "Rate limiter",
+     "meaning": "Caps how many requests a client may make.",
+     "example": "GitHub API: 5,000 requests/hour; HTTP 429 when exceeded."
+    },
+    {
+     "term": "Token bucket",
+     "meaning": "Tokens refill at a rate; each request spends one.",
+     "example": ""
+    },
+    {
+     "term": "Leaky bucket",
+     "meaning": "Requests drain at a fixed rate.",
+     "example": ""
+    }
+   ]
+  },
+  "32": {
+   "topic": "Bloom filters",
+   "video": "https://www.youtube.com/watch?v=V3pzxngeLqw",
+   "terms": [
+    {
+     "term": "Bloom filter",
+     "meaning": "Tiny structure that says \"definitely not\" or \"probably yes\".",
+     "example": "Checking if a username is taken without hitting the DB."
+    },
+    {
+     "term": "False positive",
+     "meaning": "It may wrongly say \"probably yes\"; never wrongly \"no\".",
+     "example": ""
+    }
+   ]
+  },
+  "33": {
+   "topic": "Sessions vs JWT",
+   "video": "https://www.youtube.com/watch?v=fyTxwIa-1U0",
+   "terms": [
+    {
+     "term": "Session",
+     "meaning": "Server stores login state; browser keeps a session ID cookie.",
+     "example": "Most SPAs use JWT access tokens + refresh tokens."
+    },
+    {
+     "term": "JWT",
+     "meaning": "Signed token holding claims; server need not store it.",
+     "example": ""
+    },
+    {
+     "term": "Stateless auth",
+     "meaning": "Any server can verify the request on its own.",
+     "example": ""
+    }
+   ]
+  },
+  "34": {
+   "topic": "OAuth 2 & password storage",
+   "video": "https://www.youtube.com/watch?v=ZV5yTm4pT8g",
+   "terms": [
+    {
+     "term": "OAuth 2.0",
+     "meaning": "Let an app act for you without giving it your password.",
+     "example": "\"Sign in with Google\"."
+    },
+    {
+     "term": "Hash + salt",
+     "meaning": "Store passwords as slow salted hashes (bcrypt/argon2), never plain text.",
+     "example": ""
+    }
+   ]
+  },
+  "35": {
+   "topic": "API security & pagination",
+   "video": "https://www.youtube.com/watch?v=6WZ6S-qmtqY",
+   "terms": [
+    {
+     "term": "API key / token",
+     "meaning": "Identifies and authorises the caller.",
+     "example": "Twelve tips for API security; paging through millions of products."
+    },
+    {
+     "term": "CORS",
+     "meaning": "Browser rule for which sites may call your API.",
+     "example": ""
+    },
+    {
+     "term": "Pagination",
+     "meaning": "Return big lists page by page (cursor/offset).",
+     "example": ""
+    }
+   ]
+  },
+  "36": {
+   "topic": "Containers & Docker",
+   "video": "https://www.youtube.com/watch?v=QEzbZKtLi-g",
+   "terms": [
+    {
+     "term": "Container",
+     "meaning": "App + its dependencies packaged to run the same anywhere.",
+     "example": "\"Works on my machine\" solved by Docker."
+    },
+    {
+     "term": "Image",
+     "meaning": "The read-only template a container starts from.",
+     "example": ""
+    }
+   ]
+  },
+  "37": {
+   "topic": "Kubernetes",
+   "video": "https://www.youtube.com/watch?v=TlHvYWVUZyc",
+   "terms": [
+    {
+     "term": "Pod",
+     "meaning": "Smallest unit K8s runs: one or more containers.",
+     "example": "Most large companies run services on Kubernetes."
+    },
+    {
+     "term": "Orchestration",
+     "meaning": "Scheduling, restarting and scaling containers automatically.",
+     "example": ""
+    },
+    {
+     "term": "Autoscaling",
+     "meaning": "Add/remove copies based on load.",
+     "example": ""
+    }
+   ]
+  },
+  "38": {
+   "topic": "CI/CD & deployments",
+   "video": "https://www.youtube.com/watch?v=42UP1fxi2SY",
+   "terms": [
+    {
+     "term": "CI/CD",
+     "meaning": "Every commit is built, tested and shipped automatically.",
+     "example": "GitHub Actions running tests on every pull request."
+    },
+    {
+     "term": "Blue-green",
+     "meaning": "Run old and new side by side, switch traffic at once.",
+     "example": ""
+    },
+    {
+     "term": "Canary",
+     "meaning": "Release to a small % of users first.",
+     "example": ""
+    }
+   ]
+  },
+  "39": {
+   "topic": "Observability & reliability",
+   "video": "https://www.youtube.com/watch?v=an8SrFtJBdM",
+   "terms": [
+    {
+     "term": "Logs / metrics / traces",
+     "meaning": "What happened / how much / where time went.",
+     "example": "\"99.9% uptime\" allows ~43 minutes of downtime a month."
+    },
+    {
+     "term": "SLA / SLO / SLI",
+     "meaning": "Promise to customers / internal target / measured number.",
+     "example": ""
+    },
+    {
+     "term": "SRE",
+     "meaning": "Engineering discipline that keeps production reliable.",
+     "example": ""
+    }
+   ]
+  },
+  "40": {
+   "topic": "Back-of-the-envelope estimation",
+   "video": "https://www.youtube.com/watch?v=UC5xf8FbdJc",
+   "terms": [
+    {
+     "term": "QPS",
+     "meaning": "Queries per second.",
+     "example": "100M daily users x 10 requests / 86,400 s = ~11.6k QPS."
+    },
+    {
+     "term": "Capacity planning",
+     "meaning": "Estimating storage, bandwidth and servers needed.",
+     "example": ""
+    }
+   ]
+  },
+  "41": {
+   "topic": "System design interview framework",
+   "video": "https://www.youtube.com/watch?v=i7twT3x5yv8",
+   "terms": [
+    {
+     "term": "Functional requirements",
+     "meaning": "What the system must do.",
+     "example": "Use: clarify -> estimate -> high-level design -> deep dive -> trade-offs."
+    },
+    {
+     "term": "Non-functional requirements",
+     "meaning": "How well: latency, scale, availability, cost.",
+     "example": ""
+    },
+    {
+     "term": "High-level design",
+     "meaning": "Boxes and arrows before details.",
+     "example": ""
+    }
+   ]
+  },
+  "42": {
+   "topic": "Case study: URL shortener",
+   "video": "https://www.youtube.com/watch?v=HHUi8F_qAXM",
+   "terms": [
+    {
+     "term": "Base62 encoding",
+     "meaning": "Turn a numeric ID into a short string like aZ3k9.",
+     "example": "bit.ly, tinyurl."
+    },
+    {
+     "term": "Hash collision",
+     "meaning": "Two inputs producing the same hash.",
+     "example": ""
+    },
+    {
+     "term": "301 vs 302 redirect",
+     "meaning": "Permanent vs temporary redirect.",
+     "example": ""
+    }
+   ]
+  },
+  "43": {
+   "topic": "Case study: chat system",
+   "video": "https://www.youtube.com/watch?v=okrR1KXNLtA",
+   "terms": [
+    {
+     "term": "WebSocket",
+     "meaning": "A two-way connection that stays open.",
+     "example": "WhatsApp, Slack."
+    },
+    {
+     "term": "Long polling",
+     "meaning": "Client waits on a request until there is news.",
+     "example": ""
+    },
+    {
+     "term": "Presence",
+     "meaning": "Showing who is online.",
+     "example": ""
+    }
+   ]
+  },
+  "44": {
+   "topic": "Case study: news feed",
+   "video": "https://www.youtube.com/watch?v=QmX2NPkJTKg",
+   "terms": [
+    {
+     "term": "Fan-out on write",
+     "meaning": "Push a new post into every follower's feed when posted.",
+     "example": "Instagram / X home feed."
+    },
+    {
+     "term": "Fan-out on read",
+     "meaning": "Build the feed when the user opens the app.",
+     "example": ""
+    },
+    {
+     "term": "Celebrity problem",
+     "meaning": "Fan-out on write breaks for accounts with millions of followers.",
+     "example": ""
+    }
+   ]
+  },
+  "45": {
+   "topic": "Case study: video streaming",
+   "video": "https://www.youtube.com/watch?v=jWRW2xGMqSw",
+   "terms": [
+    {
+     "term": "Transcoding",
+     "meaning": "Converting a video into many sizes and formats.",
+     "example": "YouTube, Netflix."
+    },
+    {
+     "term": "Adaptive bitrate",
+     "meaning": "Player switches quality as your network changes.",
+     "example": ""
+    },
+    {
+     "term": "Object storage",
+     "meaning": "Cheap storage for big files (S3).",
+     "example": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+  "title": "45-Day AI Builder Program",
+  "goal": "After 45 days every intern can build, test and ship AI products and agents with Claude Code, with the maths and system design to take on new problems.",
+  "schedule": [
+    {
+      "time": "09:30 - 11:30",
+      "block": "AI / ML videos",
+      "dur": "2 hrs",
+      "what": "Andrew Ng first, then Stanford, Karpathy and agent talks.",
+      "icon": "🧠"
+    },
+    {
+      "time": "11:30 - 13:00",
+      "block": "Build today",
+      "dur": "1.5 hrs",
+      "what": "The task in the BUILD TODAY card of each day. The most important part.",
+      "icon": "🛠️"
+    },
+    {
+      "time": "13:00 - 14:00",
+      "block": "Lunch",
+      "dur": "-",
+      "what": "Not counted in the 6 hours.",
+      "icon": "🍱"
+    },
+    {
+      "time": "14:00 - 15:00",
+      "block": "Claude Code & Dev",
+      "dur": "1 hr",
+      "what": "About 45 min of video, then 15 min trying it in your own repo.",
+      "icon": "💻"
+    },
+    {
+      "time": "15:00 - 16:00",
+      "block": "Maths + System Design",
+      "dur": "1 hr",
+      "what": "Maths video (~35 min) + system design video and terms (~15 min) + 2-3 practice problems.",
+      "icon": "📐"
+    },
+    {
+      "time": "16:00 - 16:30",
+      "block": "Wrap-up",
+      "dur": "30 min",
+      "what": "Push code to GitHub, 5 lines in notes/day-XX.md, mark videos Done, post your stand-up update.",
+      "icon": "✅"
+    }
+  ],
+  "rules": [
+    "Ship something every day: code pushed to GitHub. No push = day not done.",
+    "Days 7, 14, 21, 28, 35 and 42 are demo days: a 5-minute demo of what you built + a short quiz.",
+    "Use Claude Code for coding, but you must be able to explain every line in your demo.",
+    "Watch at the speed shown (YouTube: Settings > Playback speed). Long videos are split into parts; the Part 2 link starts at the right minute.",
+    "Stuck for 30 minutes? Ask in the team channel: what you tried, the error, your guess.",
+    "Behind? Catch up at the weekend. Never skip the build to watch more videos.",
+    "Each week: 3 days at the CoE Lab and 3 days remote. Pick your days on the Attendance tab and check in every day."
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "days": "1-7",
+      "demo": 7,
+      "build": "A working ML predictor (regression + classifier) with a README.",
+      "emoji": "📈"
+    },
+    {
+      "week": 2,
+      "days": "8-14",
+      "demo": 14,
+      "build": "Your own neural network, first in NumPy, then in PyTorch.",
+      "emoji": "🧬"
+    },
+    {
+      "week": 3,
+      "days": "15-21",
+      "demo": 21,
+      "build": "An image app: upload a photo, get a prediction (Gradio/Streamlit).",
+      "emoji": "🖼️"
+    },
+    {
+      "week": 4,
+      "days": "22-28",
+      "demo": 28,
+      "build": "A mini GPT you trained yourself + a LoRA fine-tune.",
+      "emoji": "🤖"
+    },
+    {
+      "week": 5,
+      "days": "29-35",
+      "demo": 35,
+      "build": "A research agent that uses tools.",
+      "emoji": "🔎"
+    },
+    {
+      "week": 6,
+      "days": "36-42",
+      "demo": 42,
+      "build": "An agent with RAG, memory, guardrails and an eval score.",
+      "emoji": "🛡️"
+    },
+    {
+      "week": 7,
+      "days": "43-45",
+      "demo": 45,
+      "build": "Capstone: an end-to-end AI agent product, shipped and demoed.",
+      "emoji": "🚀"
+    }
+  ],
+  "links": [
+    {
+      "name": "Andrew Ng - Agentic AI course (free)",
+      "url": "https://www.deeplearning.ai/courses/agentic-ai/"
+    },
+    {
+      "name": "Claude Code documentation",
+      "url": "https://docs.claude.com/en/docs/claude-code/overview"
+    },
+    {
+      "name": "Anthropic free courses",
+      "url": "https://anthropic.skilljar.com/"
+    }
+  ],
+  "shifts": {
+    "A": "Shift A (Morning): 9:00 AM - 2:00 PM",
+    "B": "Shift B (Afternoon): 2:00 PM - 7:00 PM"
+  },
+  "council": {
+    "name": "Neural AI Governance - Student Governing Council",
+    "tagline": "Committee-driven execution under faculty oversight and Bharath Lighthouse mentorship",
+    "structure": "10 selected final-year students - 6-month tenure - Rotational leadership - Reports to Institutional Governing Committee",
+    "committee": "Institutional Governing Committee: HODs - Placement Officer - Faculty Coordinators - Bharath Lighthouse Representatives"
+  },
+  "roles": {
+    "President": {
+      "dept": "Leadership & Administration",
+      "gate": true,
+      "duties": [
+        "Leads overall student council and CoE execution",
+        "Aligns activities with institution and BLH goals",
+        "Chairs reviews and tracks final deliverables"
+      ],
+      "authority": "Reviews every council proposal and forwards the good ones to the Super Admin."
+    },
+    "Vice President": {
+      "dept": "Leadership & Administration",
+      "gate": true,
+      "duties": [
+        "Supports governance, coordination and follow-up",
+        "Monitors deadlines, action items and performance",
+        "Maintains records, reviews notes and chairs subboards"
+      ],
+      "authority": "Deputises for the President: can review and forward proposals to the Super Admin."
+    },
+    "Operations Lead": {
+      "dept": "Operations",
+      "duties": [
+        "Manages day-to-day functioning of the CoE",
+        "Tracks schedules, resources and execution status",
+        "Coordinates logistics, lab usage and task closure"
+      ]
+    },
+    "Program & Events Coordinator": {
+      "dept": "Operations",
+      "duties": [
+        "Organizes workshops, seminars and training sessions",
+        "Manages calendars, registrations and participation",
+        "Supports hackathons, demos and mentoring events"
+      ]
+    },
+    "Research Lead": {
+      "dept": "Research & Innovation",
+      "duties": [
+        "Identifies research themes and government use cases",
+        "Studies emerging AI governance opportunities",
+        "Guides research direction and technical reports"
+      ]
+    },
+    "Innovation & R&D Lead": {
+      "dept": "Research & Innovation",
+      "duties": [
+        "Converts ideas into experiments and PoC concepts",
+        "Coordinates prototyping and solution exploration",
+        "Documents outcomes and innovation opportunities"
+      ]
+    },
+    "AI Technical Lead": {
+      "dept": "AI Technical & Engineering",
+      "duties": [
+        "Oversees model selection, training and AI design",
+        "Builds intelligent applications, RAG and agents",
+        "Supports technical problem-solving and development"
+      ]
+    },
+    "AI Engineering & MLOps Lead": {
+      "dept": "AI Technical & Engineering",
+      "duties": [
+        "Manages environments, deployment and testing",
+        "Monitors compute usage, versions and performance",
+        "Supports infrastructure reliability and auto-scaling"
+      ]
+    },
+    "Communications & PR Lead": {
+      "dept": "Communications & Outreach",
+      "duties": [
+        "Handles branding, announcements and social media",
+        "Publishes activity highlights and success stories",
+        "Supports internal and external visibility of the CoE"
+      ]
+    },
+    "Business Analysis & Outreach Lead": {
+      "dept": "Communications & Outreach",
+      "duties": [
+        "Gathers requirements and structures use cases",
+        "Connects stakeholders, students and faculty teams",
+        "Prepares documentation, outreach and engagement"
+      ]
+    }
+  },
+  "approval": [
+    "Council member writes a proposal",
+    "President / VP reviews and forwards it",
+    "Super Admin approves",
+    "Approved work is assigned to students"
+  ]
+}

@@ -1,0 +1,31 @@
+# Fly.io config. First time:  fly launch --no-deploy --copy-config  (pick a unique app name + region, e.g. bom for Mumbai)
+#   fly secrets set DATABASE_URL='<neon pooled url>' SESSION_SECRET='<long random>' ADMIN_EMAIL=you@college.edu ADMIN_PASSWORD='long-passphrase'
+#   fly deploy
+app = "blh-coe"
+primary_region = "bom"
+
+[build]
+
+[env]
+  NODE_ENV = "production"
+  PORT = "8080"
+  TRUST_PROXY = "1"
+  REQUIRE_PW_CHANGE = "1"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"     # keep one machine running
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    grace_period = "20s"
+    interval = "30s"
+    method = "GET"
+    path = "/healthz"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

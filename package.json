@@ -1,0 +1,26 @@
+{
+  "name": "blh-coe-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BLH Centre of Excellence: 45-Day AI Builder Program & Student Governing Council platform (VIT x Bharath Lighthouse)",
+  "author": "Manoj Kumar V",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --watch server/index.js",
+    "plan": "python -I scripts/build-plan.py",
+    "test": "node --disable-warning=ExperimentalWarning tests/e2e.mjs",
+    "start:prod": "NODE_ENV=production node --disable-warning=ExperimentalWarning server/index.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@neondatabase/serverless": "^1.2.1",
+    "compression": "^1.8.2",
+    "express": "^4.21.2",
+    "serverless-http": "^4.0.0",
+    "ws": "^8.23.0"
+  }
+}

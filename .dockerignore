@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.git
+.env
+tests
+scripts
+README.md
+docs
+server/data/app.db*
+server/data/secret.key
+server/data/backups

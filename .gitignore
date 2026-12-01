@@ -1,0 +1,13 @@
+node_modules/
+server/data/app.db*
+server/data/secret.key
+server/data/backups/
+.env
+.neon
+.env.*
+!.env.example
+
+neon.ts
+.vercel
+server/data/pgdata/
+server/data/*.key
